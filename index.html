@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Discover useful shopping deals and product picks from around the world at The Global Deals Hub.">
+<title>The Global Deals Hub | Discover Better Deals</title>
+<style>
+:root{--ink:#172033;--muted:#667085;--brand:#2457e6;--brand2:#173db0;--bg:#f5f7fb;--line:#e7eaf1;--white:#fff;--green:#16865b}
+*{box-sizing:border-box}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:var(--bg)}
+a{color:inherit;text-decoration:none}.wrap{max-width:1160px;margin:auto;padding:0 20px}
+.top{background:#14213d;color:#e9efff;font-size:13px;padding:9px 0;text-align:center}
+header{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:16px 0}
+.logo{font-size:20px;font-weight:800;letter-spacing:-.5px}.logo span{color:var(--brand)}
+.navright{display:flex;align-items:center;gap:14px}.nav a{font-size:14px;font-weight:700}
+select,.search input{border:1px solid var(--line);border-radius:10px;padding:11px 12px;background:#fff;color:var(--ink)}
+.hero{padding:54px 0 40px;background:linear-gradient(115deg,#eaf0ff,#f8faff 58%,#e9f8f2)}
+.hero-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:30px;align-items:center}
+.eyebrow{color:var(--brand);font-weight:800;text-transform:uppercase;letter-spacing:1.5px;font-size:12px}
+h1{font-size:clamp(34px,5vw,54px);line-height:1.05;letter-spacing:-1.8px;margin:13px 0}
+.hero p{color:#526078;font-size:17px;line-height:1.6;max-width:620px}
+.search{display:flex;gap:8px;margin-top:24px;max-width:560px}.search input{flex:1;min-width:0;font-size:15px}
+.btn{display:inline-block;border:0;border-radius:10px;padding:12px 17px;background:var(--brand);color:white;font-weight:800;cursor:pointer}
+.btn:hover{background:var(--brand2)}
+.hero-card{background:#fff;border:1px solid #e3e9f7;border-radius:22px;padding:25px;box-shadow:0 14px 40px #243b6b12}
+.hero-card .big{font-size:48px}.hero-card h3{margin:8px 0}.hero-card p{font-size:14px;margin:6px 0}
+section{padding:36px 0}.section-head{display:flex;justify-content:space-between;align-items:end;gap:12px;margin-bottom:18px}
+h2{font-size:26px;letter-spacing:-.6px;margin:0 0 6px}.sub{color:var(--muted);margin:0;font-size:14px}
+.categories{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}
+.cat{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px 12px;text-align:center;font-weight:700;font-size:14px}
+.cat .emoji{display:block;font-size:27px;margin-bottom:8px}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0}
+.filter{border:1px solid var(--line);background:#fff;padding:9px 14px;border-radius:999px;cursor:pointer;font-weight:700;color:#526078}
+.filter.active{background:#eaf0ff;color:var(--brand);border-color:#cbd8ff}
+.products{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.product{background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden}
+.product-art{height:150px;background:linear-gradient(135deg,#edf1f8,#f8faff);display:grid;place-items:center;font-size:48px}
+.product-body{padding:17px}.tag{font-size:11px;text-transform:uppercase;letter-spacing:1px;color:var(--green);font-weight:800}
+.product h3{font-size:17px;margin:8px 0}.product p{font-size:13px;line-height:1.5;color:var(--muted);min-height:38px}
+.product .btn{width:100%;text-align:center;margin-top:8px;font-size:13px}
+.note{font-size:12px;color:var(--muted);line-height:1.55;margin-top:16px}
+.callout{background:#172b55;color:#fff;border-radius:18px;padding:28px;display:flex;justify-content:space-between;align-items:center;gap:20px}
+.callout p{color:#d4def7;line-height:1.5;margin:7px 0 0}.callout .btn{background:#fff;color:#172b55;white-space:nowrap}
+footer{background:#111c33;color:#dce4f7;padding:32px 0;margin-top:25px}
+footer .foot{display:flex;justify-content:space-between;gap:25px;flex-wrap:wrap}
+footer p{color:#aebbd7;font-size:13px;line-height:1.6;max-width:620px}
+footer a{font-size:13px;color:#fff;text-decoration:underline}
+@media(max-width:760px){.hero-grid{grid-template-columns:1fr}.hero-card{display:none}.categories{grid-template-columns:repeat(2,1fr)}.products{grid-template-columns:1fr 1fr}.navright a{display:none}.logo{font-size:17px}.callout{display:block}.callout .btn{margin-top:16px}}
+@media(max-width:480px){.products{grid-template-columns:1fr}.search{flex-direction:column}.search .btn{width:100%}.section-head{display:block}.section-head .sub{margin-top:5px}}
+</style>
+</head>
+<body>
+<div class="top">Smart finds. Useful deals. Shopping links from around the world.</div>
+<header><div class="wrap nav">
+  <a class="logo" href="#"><span>THE</span> GLOBAL DEALS HUB</a>
+  <div class="navright">
+    <a href="#categories">Categories</a><a href="#deals">Latest Deals</a><a href="#about">About</a>
+    <select id="region" aria-label="Choose region"><option value="Worldwide">Worldwide</option><option value="USA">USA</option><option value="Pakistan">Pakistan</option><option value="UK">UK</option></select>
+  </div>
+</div></header>
+<main>
+<section class="hero"><div class="wrap hero-grid">
+ <div><div class="eyebrow">Discover • Compare • Shop</div>
+  <h1>Find deals worth<br>your attention.</h1>
+  <p>Explore useful products, shopping ideas and hand-picked offers for shoppers in the USA, Pakistan and beyond.</p>
+  <div class="search"><input id="search" type="search" placeholder="Search products or categories..." aria-label="Search products"><button class="btn" onclick="searchDeals()">Search deals</button></div>
+ </div>
+ <div class="hero-card"><div class="big">🌍</div><h3>Deals for a global audience</h3><p>Browse product picks by category and choose the shopping region that works for you.</p><p><strong>New finds added regularly.</strong></p></div>
+</div></section>
+<section id="categories"><div class="wrap">
+ <div class="section-head"><div><h2>Shop by category</h2><p class="sub">Explore popular product categories.</p></div></div>
+ <div class="categories">
+  <a class="cat" href="#deals" onclick="setFilter('Electronics')"><span class="emoji">🎧</span>Electronics</a>
+  <a class="cat" href="#deals" onclick="setFilter('Home')"><span class="emoji">🏠</span>Home & Living</a>
+  <a class="cat" href="#deals" onclick="setFilter('Fashion')"><span class="emoji">👟</span>Fashion</a>
+  <a class="cat" href="#deals" onclick="setFilter('Kitchen')"><span class="emoji">🍳</span>Kitchen</a>
+  <a class="cat" href="#deals" onclick="setFilter('Beauty')"><span class="emoji">✨</span>Beauty</a>
+ </div>
+</div></section>
+<section id="deals"><div class="wrap">
+ <div class="section-head"><div><h2>Featured product picks</h2><p class="sub">Starter layout — replace these examples with verified live offers.</p></div></div>
+ <div class="filters">
+  <button class="filter active" onclick="setFilter('All',this)">All</button>
+  <button class="filter" onclick="setFilter('Electronics',this)">Electronics</button>
+  <button class="filter" onclick="setFilter('Home',this)">Home</button>
+  <button class="filter" onclick="setFilter('Fashion',this)">Fashion</button>
+  <button class="filter" onclick="setFilter('Kitchen',this)">Kitchen</button>
+  <button class="filter" onclick="setFilter('Beauty',this)">Beauty</button>
+ </div>
+ <div class="products" id="productGrid">
+  <article class="product" data-category="Electronics"><div class="product-art">🎧</div><div class="product-body"><div class="tag">Electronics</div><h3>Wireless Headphones</h3><p>Add a short, honest description and the verified current price here.</p><a class="btn" href="#" onclick="alert('Add your approved affiliate or store link before publishing.');return false">View deal</a></div></article>
+  <article class="product" data-category="Home"><div class="product-art">💡</div><div class="product-body"><div class="tag">Home & Living</div><h3>Smart Home Lighting</h3><p>Highlight the main benefit, key features and who this product suits.</p><a class="btn" href="#" onclick="alert('Add your approved affiliate or store link before publishing.');return false">View deal</a></div></article>
+  <article class="product" data-category="Kitchen"><div class="product-art">🍳</div><div class="product-body"><div class="tag">Kitchen</div><h3>Everyday Kitchen Essential</h3><p>Use accurate product details and check shipping availability by country.</p><a class="btn" href="#" onclick="alert('Add your approved affiliate or store link before publishing.');return false">View deal</a></div></article>
+  <article class="product" data-category="Fashion"><div class="product-art">👟</div><div class="product-body"><div class="tag">Fashion</div><h3>Casual Everyday Sneakers</h3><p>Add sizing information, material details and a link to the correct store.</p><a class="btn" href="#" onclick="alert('Add your approved affiliate or store link before publishing.');return false">View deal</a></div></article>
+  <article class="product" data-category="Beauty"><div class="product-art">🧴</div><div class="product-body"><div class="tag">Beauty</div><h3>Daily Personal Care Pick</h3><p>Describe what it does without making unsupported health or beauty claims.</p><a class="btn" href="#" onclick="alert('Add your approved affiliate or store link before publishing.');return false">View deal</a></div></article>
+  <article class="product" data-category="Electronics"><div class="product-art">⌚</div><div class="product-body"><div class="tag">Electronics</div><h3>Smartwatch</h3><p>Include compatibility, battery information and a verified retailer link.</p><a class="btn" href="#" onclick="alert('Add your approved affiliate or store link before publishing.');return false">View deal</a></div></article>
+ </div>
+ <p class="note">Important: These are sample cards, not live offers. No prices, discounts or product availability are being claimed. Add only verified information and working links before publishing.</p>
+</div></section>
+<section id="about"><div class="wrap"><div class="callout"><div><h2>Good finds, all in one place.</h2><p>We help shoppers discover useful products and compare shopping options across regions.</p></div><a class="btn" href="#deals">Explore product picks</a></div></div></section>
+</main>
+<footer><div class="wrap foot"><div><strong>THE GLOBAL DEALS HUB</strong><p>Product discovery and shopping inspiration for a global audience. Always check the retailer's final price, delivery area and terms before buying.</p></div><div><a href="#about">About</a><br><br><a href="#deals">Product picks</a></div></div>
+<div class="wrap"><p>Affiliate disclosure: Some links on this website may be affiliate links. If you buy through them, we may earn a commission at no extra cost to you. This starter site must be updated with your actual affiliate disclosures and privacy information before launch.</p><p>© 2026 The Global Deals Hub</p></div></footer>
+<script>
+let currentFilter='All';
+function setFilter(category,button){
+ currentFilter=category;
+ document.querySelectorAll('.filter').forEach(b=>b.classList.toggle('active',b.textContent.trim()===category));
+ filterCards();
+}
+function filterCards(){
+ const term=(document.getElementById('search').value||'').toLowerCase();
+ document.querySelectorAll('.product').forEach(card=>{
+  const matchesCategory=currentFilter==='All'||card.dataset.category===currentFilter;
+  const matchesText=card.innerText.toLowerCase().includes(term);
+  card.style.display=matchesCategory&&matchesText?'':'none';
+ });
+}
+function searchDeals(){filterCards();document.getElementById('deals').scrollIntoView({behavior:'smooth'});}
+document.getElementById('search').addEventListener('input',filterCards);
+</script>
+</body>
+</html>
