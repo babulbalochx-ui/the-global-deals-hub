@@ -1,124 +1,290 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Discover useful shopping deals and product picks from around the world at The Global Deals Hub.">
-<title>The Global Deals Hub | Discover Better Deals</title>
-<style>
-:root{--ink:#172033;--muted:#667085;--brand:#2457e6;--brand2:#173db0;--bg:#f5f7fb;--line:#e7eaf1;--white:#fff;--green:#16865b}
-*{box-sizing:border-box}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:var(--bg)}
-a{color:inherit;text-decoration:none}.wrap{max-width:1160px;margin:auto;padding:0 20px}
-.top{background:#14213d;color:#e9efff;font-size:13px;padding:9px 0;text-align:center}
-header{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
-.nav{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:16px 0}
-.logo{font-size:20px;font-weight:800;letter-spacing:-.5px}.logo span{color:var(--brand)}
-.navright{display:flex;align-items:center;gap:14px}.nav a{font-size:14px;font-weight:700}
-select,.search input{border:1px solid var(--line);border-radius:10px;padding:11px 12px;background:#fff;color:var(--ink)}
-.hero{padding:54px 0 40px;background:linear-gradient(115deg,#eaf0ff,#f8faff 58%,#e9f8f2)}
-.hero-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:30px;align-items:center}
-.eyebrow{color:var(--brand);font-weight:800;text-transform:uppercase;letter-spacing:1.5px;font-size:12px}
-h1{font-size:clamp(34px,5vw,54px);line-height:1.05;letter-spacing:-1.8px;margin:13px 0}
-.hero p{color:#526078;font-size:17px;line-height:1.6;max-width:620px}
-.search{display:flex;gap:8px;margin-top:24px;max-width:560px}.search input{flex:1;min-width:0;font-size:15px}
-.btn{display:inline-block;border:0;border-radius:10px;padding:12px 17px;background:var(--brand);color:white;font-weight:800;cursor:pointer}
-.btn:hover{background:var(--brand2)}
-.hero-card{background:#fff;border:1px solid #e3e9f7;border-radius:22px;padding:25px;box-shadow:0 14px 40px #243b6b12}
-.hero-card .big{font-size:48px}.hero-card h3{margin:8px 0}.hero-card p{font-size:14px;margin:6px 0}
-section{padding:36px 0}.section-head{display:flex;justify-content:space-between;align-items:end;gap:12px;margin-bottom:18px}
-h2{font-size:26px;letter-spacing:-.6px;margin:0 0 6px}.sub{color:var(--muted);margin:0;font-size:14px}
-.categories{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}
-.cat{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px 12px;text-align:center;font-weight:700;font-size:14px}
-.cat .emoji{display:block;font-size:27px;margin-bottom:8px}
-.filters{display:flex;gap:8px;flex-wrap:wrap;margin:18px 0}
-.filter{border:1px solid var(--line);background:#fff;padding:9px 14px;border-radius:999px;cursor:pointer;font-weight:700;color:#526078}
-.filter.active{background:#eaf0ff;color:var(--brand);border-color:#cbd8ff}
-.products{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-.product{background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden}
-.product-art{height:150px;background:linear-gradient(135deg,#edf1f8,#f8faff);display:grid;place-items:center;font-size:48px}
-.product-body{padding:17px}.tag{font-size:11px;text-transform:uppercase;letter-spacing:1px;color:var(--green);font-weight:800}
-.product h3{font-size:17px;margin:8px 0}.product p{font-size:13px;line-height:1.5;color:var(--muted);min-height:38px}
-.product .btn{width:100%;text-align:center;margin-top:8px;font-size:13px}
-.note{font-size:12px;color:var(--muted);line-height:1.55;margin-top:16px}
-.callout{background:#172b55;color:#fff;border-radius:18px;padding:28px;display:flex;justify-content:space-between;align-items:center;gap:20px}
-.callout p{color:#d4def7;line-height:1.5;margin:7px 0 0}.callout .btn{background:#fff;color:#172b55;white-space:nowrap}
-footer{background:#111c33;color:#dce4f7;padding:32px 0;margin-top:25px}
-footer .foot{display:flex;justify-content:space-between;gap:25px;flex-wrap:wrap}
-footer p{color:#aebbd7;font-size:13px;line-height:1.6;max-width:620px}
-footer a{font-size:13px;color:#fff;text-decoration:underline}
-@media(max-width:760px){.hero-grid{grid-template-columns:1fr}.hero-card{display:none}.categories{grid-template-columns:repeat(2,1fr)}.products{grid-template-columns:1fr 1fr}.navright a{display:none}.logo{font-size:17px}.callout{display:block}.callout .btn{margin-top:16px}}
-@media(max-width:480px){.products{grid-template-columns:1fr}.search{flex-direction:column}.search .btn{width:100%}.section-head{display:block}.section-head .sub{margin-top:5px}}
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0874d1">
+  <meta name="description" content="Discover useful products and handpicked shopping deals at The Global Deals Hub.">
+  <title>The Global Deals Hub | Discover Great Finds</title>
+  <style>
+    :root{--blue:#0874d1;--blue-dark:#075da8;--navy:#102b46;--ink:#18334d;--muted:#64748b;--bg:#f3f7fc;--line:#e3ebf4;--white:#fff;--yellow:#ffc220}
+    *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}
+    body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:var(--bg);line-height:1.55}
+    a{color:inherit;text-decoration:none}button,input,select{font:inherit}
+    button,a{ -webkit-tap-highlight-color:transparent}
+    .announcement{background:var(--navy);color:#fff;text-align:center;padding:8px 14px;font-size:13px}
+    header{position:sticky;top:0;z-index:20;background:#fff;box-shadow:0 2px 14px #102b4610}
+    .header-inner{max-width:1200px;margin:auto;padding:15px 20px;display:flex;align-items:center;justify-content:space-between;gap:18px}
+    .logo{font-size:20px;font-weight:900;letter-spacing:.2px;color:var(--blue);white-space:nowrap}.logo span{color:var(--navy)}
+    nav{display:flex;align-items:center;gap:22px}nav a{font-size:14px;font-weight:700}nav a:hover,.text-link:hover{color:var(--blue)}
+    .menu-btn{display:none;background:var(--blue);color:#fff;border:0;border-radius:8px;padding:10px 13px;cursor:pointer}
+    .hero{background:linear-gradient(125deg,#e2efff,#f8fbff);text-align:center;padding:72px 18px 66px}
+    .eyebrow{display:inline-block;color:var(--blue);font-weight:800;font-size:12px;letter-spacing:1.2px;text-transform:uppercase;margin-bottom:10px}
+    .hero h1{font-size:clamp(32px,5vw,53px);line-height:1.12;color:#123e68;margin:0 auto 14px;max-width:800px}
+    .hero p{color:#52677e;font-size:17px;max-width:650px;margin:0 auto}
+    .search{max-width:650px;margin:27px auto 0;display:flex;gap:7px;background:#fff;padding:6px;border-radius:11px;box-shadow:0 5px 22px #16416b17}
+    .search input{flex:1;min-width:0;border:0;outline:0;padding:12px 14px;border-radius:8px}
+    .btn{display:inline-flex;justify-content:center;align-items:center;background:var(--blue);color:#fff;border:0;border-radius:8px;padding:12px 20px;font-weight:800;cursor:pointer}
+    .btn:hover{background:var(--blue-dark)}
+    .container{max-width:1200px;margin:auto;padding:52px 20px}
+    .section-head{display:flex;align-items:end;justify-content:space-between;gap:14px;flex-wrap:wrap;margin-bottom:23px}
+    .section-head h2{font-size:28px;margin:0;color:var(--navy)}.section-head p{margin:5px 0 0;color:var(--muted)}
+    .categories{display:grid;grid-template-columns:repeat(6,1fr);gap:14px}
+    .category{display:block;text-align:center;background:#fff;border:1px solid var(--line);border-radius:13px;padding:20px 10px;transition:.2s}
+    .category:hover{transform:translateY(-3px);border-color:var(--blue);box-shadow:0 7px 18px #102b4610}
+    .category .emoji{font-size:32px;display:block}.category h3{font-size:14px;margin:9px 0 0}
+    .toolbar{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin:18px 0 22px}
+    .filters{display:flex;gap:8px;flex-wrap:wrap}
+    .filter{border:1px solid #d5e0ec;background:#fff;color:var(--ink);padding:8px 15px;border-radius:30px;cursor:pointer;font-size:13px;font-weight:700}
+    .filter.active,.filter:hover{background:var(--blue);border-color:var(--blue);color:#fff}
+    .sort{border:1px solid #d5e0ec;background:#fff;border-radius:8px;padding:9px 11px;color:var(--ink)}
+    .products{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+    .product-card{background:#fff;border:1px solid var(--line);border-radius:13px;overflow:hidden;transition:.2s;display:flex;flex-direction:column}
+    .product-card:hover{transform:translateY(-3px);box-shadow:0 9px 25px #00000012}
+    .product-image-wrap{height:190px;background:#f8fafc;display:flex;align-items:center;justify-content:center;padding:12px}
+    .product-image{width:100%;height:100%;object-fit:contain}
+    .image-placeholder{font-size:48px}
+    .product-info{padding:15px;display:flex;flex-direction:column;flex:1}
+    .product-category{font-size:11px;font-weight:800;letter-spacing:.7px;color:var(--blue);text-transform:uppercase}
+    .product-info h3{font-size:16px;line-height:1.35;margin:7px 0}
+    .product-info p{font-size:13px;color:var(--muted);margin:0 0 12px;flex:1}
+    .price{font-size:19px;font-weight:900;color:var(--navy)}
+    .price-note{font-size:11px;color:var(--muted);margin-top:2px}
+    .buy-btn{display:block;text-align:center;background:var(--yellow);color:#172033;padding:11px 10px;border-radius:7px;font-weight:900;margin-top:13px}
+    .buy-btn:hover{background:#f0ae00}
+    .empty{grid-column:1/-1;background:#fff;border:1px dashed #cbd8e6;border-radius:13px;text-align:center;padding:40px 18px;color:var(--muted)}
+    .empty h3{color:var(--navy);margin:0 0 6px}.empty p{margin:0}
+    .benefits{background:#fff;padding:34px 20px;display:grid;grid-template-columns:repeat(3,1fr);gap:20px;text-align:center;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+    .benefits h3{font-size:16px;margin:7px 0}.benefits p{font-size:13px;color:var(--muted);margin:0}
+    .benefit-icon{font-size:27px}
+    .info-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+    .info-card{background:#fff;border:1px solid var(--line);padding:25px;border-radius:13px}
+    .info-card h2{margin:0 0 8px;color:var(--navy)}.info-card p{color:var(--muted);margin:7px 0}
+    .policy{background:#fff;border:1px solid var(--line);border-radius:13px;padding:25px;margin-top:20px}
+    .policy h2{margin:0 0 10px;color:var(--navy)}.policy h3{font-size:16px;margin:18px 0 5px}.policy p,.policy li{font-size:14px;color:var(--muted)}
+    footer{background:var(--navy);color:#fff;padding:40px 20px 18px}
+    .footer-inner{max-width:1200px;margin:auto;display:grid;grid-template-columns:2fr 1fr 1fr;gap:30px}
+    footer h3{margin:0 0 10px;font-size:16px}footer p,footer a{font-size:13px;line-height:1.8;color:#c3d2e1}
+    footer a{display:block}footer a:hover{color:#fff}
+    .disclosure{max-width:1200px;margin:22px auto 0;border-top:1px solid #ffffff22;padding-top:15px;color:#c3d2e1;font-size:12px}
+    .copyright{text-align:center;color:#c3d2e1;font-size:12px;margin-top:15px}
+    .back-top{position:fixed;right:17px;bottom:17px;background:var(--blue);color:#fff;border:0;border-radius:50%;width:42px;height:42px;font-size:19px;cursor:pointer;box-shadow:0 4px 14px #0002}
+    @media(max-width:900px){.categories{grid-template-columns:repeat(3,1fr)}.products{grid-template-columns:repeat(3,minmax(0,1fr))}nav{gap:13px}}
+    @media(max-width:650px){.header-inner{flex-wrap:wrap}.menu-btn{display:block}nav{display:none;width:100%;flex-direction:column;align-items:flex-start;gap:0;padding:7px 0}nav.open{display:flex}nav a{padding:10px 2px;width:100%}.hero{padding:52px 15px}.hero p{font-size:15px}.search{flex-direction:column}.categories{grid-template-columns:repeat(2,1fr)}.products{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.product-image-wrap{height:145px}.product-info{padding:11px}.product-info h3{font-size:14px}.price{font-size:17px}.benefits{grid-template-columns:1fr}.info-grid,.footer-inner{grid-template-columns:1fr}.container{padding:38px 14px}.section-head h2{font-size:24px}}
+    @media(max-width:360px){.products{grid-template-columns:1fr}.product-image-wrap{height:190px}}
+  </style>
 </head>
 <body>
-<div class="top">Smart finds. Useful deals. Shopping links from around the world.</div>
-<header><div class="wrap nav">
-  <a class="logo" href="#"><span>THE</span> GLOBAL DEALS HUB</a>
-  <div class="navright">
-    <a href="#categories">Categories</a><a href="#deals">Latest Deals</a><a href="#about">About</a>
-    <select id="region" aria-label="Choose region"><option value="Worldwide">Worldwide</option><option value="USA">USA</option><option value="Pakistan">Pakistan</option><option value="UK">UK</option></select>
-  </div>
-</div></header>
-<main>
-<section class="hero"><div class="wrap hero-grid">
- <div><div class="eyebrow">Discover • Compare • Shop</div>
-  <h1>Find deals worth<br>your attention.</h1>
-  <p>Explore useful products, shopping ideas and hand-picked offers for shoppers in the USA, Pakistan and beyond.</p>
-  <div class="search"><input id="search" type="search" placeholder="Search products or categories..." aria-label="Search products"><button class="btn" onclick="searchDeals()">Search deals</button></div>
- </div>
- <div class="hero-card"><div class="big">🌍</div><h3>Deals for a global audience</h3><p>Browse product picks by category and choose the shopping region that works for you.</p><p><strong>New finds added regularly.</strong></p></div>
-</div></section>
-<section id="categories"><div class="wrap">
- <div class="section-head"><div><h2>Shop by category</h2><p class="sub">Explore popular product categories.</p></div></div>
- <div class="categories">
-  <a class="cat" href="#deals" onclick="setFilter('Electronics')"><span class="emoji">🎧</span>Electronics</a>
-  <a class="cat" href="#deals" onclick="setFilter('Home')"><span class="emoji">🏠</span>Home & Living</a>
-  <a class="cat" href="#deals" onclick="setFilter('Fashion')"><span class="emoji">👟</span>Fashion</a>
-  <a class="cat" href="#deals" onclick="setFilter('Kitchen')"><span class="emoji">🍳</span>Kitchen</a>
-  <a class="cat" href="#deals" onclick="setFilter('Beauty')"><span class="emoji">✨</span>Beauty</a>
- </div>
-</div></section>
-<section id="deals"><div class="wrap">
- <div class="section-head"><div><h2>Featured product picks</h2><p class="sub">Starter layout — replace these examples with verified live offers.</p></div></div>
- <div class="filters">
-  <button class="filter active" onclick="setFilter('All',this)">All</button>
-  <button class="filter" onclick="setFilter('Electronics',this)">Electronics</button>
-  <button class="filter" onclick="setFilter('Home',this)">Home</button>
-  <button class="filter" onclick="setFilter('Fashion',this)">Fashion</button>
-  <button class="filter" onclick="setFilter('Kitchen',this)">Kitchen</button>
-  <button class="filter" onclick="setFilter('Beauty',this)">Beauty</button>
- </div>
- <div class="products" id="productGrid">
-  <article class="product" data-category="Electronics"><div class="product-art">🎧</div><div class="product-body"><div class="tag">Electronics</div><h3>Wireless Headphones</h3><p>Add a short, honest description and the verified current price here.</p><a class="btn" href="#" onclick="alert('Add your approved affiliate or store link before publishing.');return false">View deal</a></div></article>
-  <article class="product" data-category="Home"><div class="product-art">💡</div><div class="product-body"><div class="tag">Home & Living</div><h3>Smart Home Lighting</h3><p>Highlight the main benefit, key features and who this product suits.</p><a class="btn" href="#" onclick="alert('Add your approved affiliate or store link before publishing.');return false">View deal</a></div></article>
-  <article class="product" data-category="Kitchen"><div class="product-art">🍳</div><div class="product-body"><div class="tag">Kitchen</div><h3>Everyday Kitchen Essential</h3><p>Use accurate product details and check shipping availability by country.</p><a class="btn" href="#" onclick="alert('Add your approved affiliate or store link before publishing.');return false">View deal</a></div></article>
-  <article class="product" data-category="Fashion"><div class="product-art">👟</div><div class="product-body"><div class="tag">Fashion</div><h3>Casual Everyday Sneakers</h3><p>Add sizing information, material details and a link to the correct store.</p><a class="btn" href="#" onclick="alert('Add your approved affiliate or store link before publishing.');return false">View deal</a></div></article>
-  <article class="product" data-category="Beauty"><div class="product-art">🧴</div><div class="product-body"><div class="tag">Beauty</div><h3>Daily Personal Care Pick</h3><p>Describe what it does without making unsupported health or beauty claims.</p><a class="btn" href="#" onclick="alert('Add your approved affiliate or store link before publishing.');return false">View deal</a></div></article>
-  <article class="product" data-category="Electronics"><div class="product-art">⌚</div><div class="product-body"><div class="tag">Electronics</div><h3>Smartwatch</h3><p>Include compatibility, battery information and a verified retailer link.</p><a class="btn" href="#" onclick="alert('Add your approved affiliate or store link before publishing.');return false">View deal</a></div></article>
- </div>
- <p class="note">Important: These are sample cards, not live offers. No prices, discounts or product availability are being claimed. Add only verified information and working links before publishing.</p>
-</div></section>
-<section id="about"><div class="wrap"><div class="callout"><div><h2>Good finds, all in one place.</h2><p>We help shoppers discover useful products and compare shopping options across regions.</p></div><a class="btn" href="#deals">Explore product picks</a></div></div></section>
-</main>
-<footer><div class="wrap foot"><div><strong>THE GLOBAL DEALS HUB</strong><p>Product discovery and shopping inspiration for a global audience. Always check the retailer's final price, delivery area and terms before buying.</p></div><div><a href="#about">About</a><br><br><a href="#deals">Product picks</a></div></div>
-<div class="wrap"><p>Affiliate disclosure: Some links on this website may be affiliate links. If you buy through them, we may earn a commission at no extra cost to you. This starter site must be updated with your actual affiliate disclosures and privacy information before launch.</p><p>© 2026 The Global Deals Hub</p></div></footer>
-<script>
-let currentFilter='All';
-function setFilter(category,button){
- currentFilter=category;
- document.querySelectorAll('.filter').forEach(b=>b.classList.toggle('active',b.textContent.trim()===category));
- filterCards();
-}
-function filterCards(){
- const term=(document.getElementById('search').value||'').toLowerCase();
- document.querySelectorAll('.product').forEach(card=>{
-  const matchesCategory=currentFilter==='All'||card.dataset.category===currentFilter;
-  const matchesText=card.innerText.toLowerCase().includes(term);
-  card.style.display=matchesCategory&&matchesText?'':'none';
- });
-}
-function searchDeals(){filterCards();document.getElementById('deals').scrollIntoView({behavior:'smooth'});}
-document.getElementById('search').addEventListener('input',filterCards);
-</script>
+  <div class="announcement">Discover useful finds and shopping deals from around the web</div>
+  <header>
+    <div class="header-inner">
+      <a class="logo" href="#home" aria-label="The Global Deals Hub home">GLOBAL <span>DEALS HUB</span></a>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="navigation" onclick="toggleMenu()">☰ Menu</button>
+      <nav id="navigation" aria-label="Main navigation">
+        <a href="#home" onclick="closeMenu()">Home</a>
+        <a href="#categories" onclick="closeMenu()">Categories</a>
+        <a href="#deals" onclick="closeMenu()">Featured Deals</a>
+        <a href="#about" onclick="closeMenu()">About</a>
+        <a href="#contact" onclick="closeMenu()">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <span class="eyebrow">The Global Deals Hub</span>
+      <h1>Find Deals Worth Your Attention</h1>
+      <p>Discover useful products, explore popular categories and follow our links to shop directly with the retailer.</p>
+      <form class="search" id="searchForm" role="search">
+        <input id="searchInput" type="search" placeholder="Search products..." aria-label="Search products">
+        <button class="btn" type="submit">Search Deals</button>
+      </form>
+    </section>
+
+    <section class="container" id="categories">
+      <div class="section-head"><div><h2>Shop by Category</h2><p>Explore products across popular categories.</p></div></div>
+      <div class="categories">
+        <a class="category" href="#deals" onclick="setCategory('Electronics')"><span class="emoji">🎧</span><h3>Electronics</h3></a>
+        <a class="category" href="#deals" onclick="setCategory('Home')"><span class="emoji">🏠</span><h3>Home & Living</h3></a>
+        <a class="category" href="#deals" onclick="setCategory('Kitchen')"><span class="emoji">🍳</span><h3>Kitchen</h3></a>
+        <a class="category" href="#deals" onclick="setCategory('Fashion')"><span class="emoji">👟</span><h3>Fashion</h3></a>
+        <a class="category" href="#deals" onclick="setCategory('Beauty')"><span class="emoji">✨</span><h3>Beauty</h3></a>
+        <a class="category" href="#deals" onclick="setCategory('Toys')"><span class="emoji">🎁</span><h3>Toys & More</h3></a>
+      </div>
+    </section>
+
+    <section class="container" id="deals">
+      <div class="section-head"><div><h2>Featured Deals</h2><p>Browse our selected product recommendations.</p></div></div>
+      <div class="toolbar">
+        <div class="filters" aria-label="Filter products">
+          <button class="filter active" type="button" data-category="All">All</button>
+          <button class="filter" type="button" data-category="Electronics">Electronics</button>
+          <button class="filter" type="button" data-category="Home">Home</button>
+          <button class="filter" type="button" data-category="Kitchen">Kitchen</button>
+          <button class="filter" type="button" data-category="Fashion">Fashion</button>
+          <button class="filter" type="button" data-category="Beauty">Beauty</button>
+          <button class="filter" type="button" data-category="Toys">Toys</button>
+        </div>
+        <label class="sr-only" for="sortSelect">Sort products</label>
+        <select class="sort" id="sortSelect" aria-label="Sort products">
+          <option value="featured">Sort: Featured</option>
+          <option value="name">Name: A to Z</option>
+          <option value="low">Price: Low to High</option>
+          <option value="high">Price: High to Low</option>
+        </select>
+      </div>
+      <div class="products" id="productList" aria-live="polite"></div>
+    </section>
+
+    <section class="benefits" aria-label="Why browse The Global Deals Hub">
+      <div><div class="benefit-icon">🌎</div><h3>Discover Global Finds</h3><p>Explore useful products from popular retailers.</p></div>
+      <div><div class="benefit-icon">🔎</div><h3>Easy Product Discovery</h3><p>Browse categories and search for items you need.</p></div>
+      <div><div class="benefit-icon">🛒</div><h3>Checkout with Retailer</h3><p>Purchases are completed on the retailer's own website.</p></div>
+    </section>
+
+    <section class="container" id="about">
+      <div class="info-grid">
+        <article class="info-card"><h2>About Us</h2><p>Welcome to The Global Deals Hub. Our goal is to help shoppers discover useful products and interesting shopping finds in one convenient place.</p><p>We provide product information and links to third-party retailers. Product availability, final prices, shipping and returns are controlled by the retailer.</p></article>
+        <article class="info-card" id="contact"><h2>Contact Us</h2><p>Have a question, correction or suggestion? Contact our team by email.</p><p><a class="text-link" id="contactEmail" href="mailto:YOUR_EMAIL@example.com">YOUR_EMAIL@example.com</a></p><p><strong>Important:</strong> Replace this placeholder with your real business email before publishing.</p></article>
+      </div>
+
+      <article class="policy" id="privacy">
+        <h2>Privacy Policy</h2>
+        <p><strong>Last updated: November 25, 2026</strong></p>
+        <p>The Global Deals Hub respects your privacy. This website is a product discovery and affiliate-link website. This starter policy is general information and should be reviewed and adjusted to match the tools and services actually used on the site.</p>
+        <h3>Information we collect</h3><p>This static website does not intentionally ask visitors to submit personal information. If you contact us by email, we will receive the information you include in your message.</p>
+        <h3>Cookies and analytics</h3><p>We do not add analytics or advertising cookies in this starter version. Third-party retailers may use cookies or similar technologies when you visit their websites. Their privacy policies govern their services.</p>
+        <h3>Third-party links</h3><p>Our pages may link to third-party websites, including Walmart. We do not control those websites or their privacy practices. Please review the retailer's privacy policy before providing personal information.</p>
+        <h3>Contact</h3><p>For privacy questions, email us at the contact address shown above after replacing the placeholder with your real email.</p>
+      </article>
+
+      <article class="policy" id="terms">
+        <h2>Terms & Conditions</h2>
+        <p><strong>Last updated: November 25, 2026</strong></p>
+        <p>By using The Global Deals Hub, you agree to use this website lawfully and understand that it provides product information and links to third-party retailers.</p>
+        <h3>Product information and prices</h3><p>Product descriptions, images, availability and prices may change. Unless expressly stated otherwise, the retailer's product page is the final source for current price, stock, shipping, taxes, returns and product terms. We cannot guarantee that a displayed price remains current.</p>
+        <h3>Purchases</h3><p>Orders, payments, delivery, cancellations and returns are handled by the third-party retailer. The Global Deals Hub does not take payment or fulfil orders.</p>
+        <h3>Affiliate disclosure</h3><p>Some links may be affiliate links. We may earn a commission from qualifying purchases made through those links, at no additional cost to the shopper. This does not guarantee that every click or purchase will generate a commission.</p>
+        <h3>Third-party websites</h3><p>We are not responsible for third-party websites, products, services or policies. Visiting and purchasing from an external retailer is your decision and is subject to that retailer's terms.</p>
+        <h3>Changes</h3><p>We may update these terms and this website from time to time. Continued use after changes means you accept the updated information.</p>
+      </article>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <div><h3>THE GLOBAL DEALS HUB</h3><p>Your destination for discovering useful products and shopping finds.</p></div>
+      <div><h3>Explore</h3><a href="#home">Home</a><a href="#categories">Categories</a><a href="#deals">Featured Deals</a></div>
+      <div><h3>Information</h3><a href="#about">About Us</a><a href="#contact">Contact</a><a href="#privacy">Privacy Policy</a><a href="#terms">Terms & Conditions</a></div>
+    </div>
+    <div class="disclosure"><strong>Affiliate disclosure:</strong> We may earn commissions from qualifying purchases made through affiliate links. Prices and availability can change. Walmart is a third-party retailer; The Global Deals Hub is independent and is not owned by or affiliated with Walmart unless a formal relationship is separately disclosed.</div>
+    <div class="copyright">© <span id="year"></span> The Global Deals Hub. All rights reserved.</div>
+  </footer>
+  <button class="back-top" type="button" aria-label="Back to top" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+
+  <script>
+    /*
+      ADD PRODUCTS HERE AFTER joining/being approved for the relevant affiliate program.
+      Each product object:
+      {
+        name: "Product name",
+        description: "Short description",
+        price: "$29.99",
+        priceValue: 29.99,
+        image: "https://...image-url...",
+        category: "Electronics",
+        affiliateUrl: "https://www.walmart.com/..."
+      }
+      Use your actual approved affiliate tracking URL. Do not invent tracking links.
+      Keep prices accurate and update them when the retailer changes them.
+    */
+    const products = [
+      // Product entries will be added here later.
+    ];
+
+    let selectedCategory = "All";
+    const productList = document.getElementById("productList");
+    const searchInput = document.getElementById("searchInput");
+    const sortSelect = document.getElementById("sortSelect");
+
+    function toggleMenu() {
+      const nav = document.getElementById("navigation");
+      const button = document.querySelector(".menu-btn");
+      const isOpen = nav.classList.toggle("open");
+      button.setAttribute("aria-expanded", String(isOpen));
+    }
+    function closeMenu() {
+      document.getElementById("navigation").classList.remove("open");
+      document.querySelector(".menu-btn").setAttribute("aria-expanded", "false");
+    }
+    function setCategory(category) {
+      selectedCategory = category;
+      document.querySelectorAll(".filter").forEach(button => {
+        button.classList.toggle("active", button.dataset.category === category);
+      });
+      renderProducts();
+    }
+    function safeImageUrl(value) {
+      try {
+        const url = new URL(value, window.location.href);
+        return url.protocol === "https:" ? url.href : "";
+      } catch (_) { return ""; }
+    }
+    function safeAffiliateUrl(value) {
+      try {
+        const url = new URL(value);
+        const host = url.hostname.toLowerCase();
+        const isWalmart = host === "walmart.com" || host.endsWith(".walmart.com");
+        return url.protocol === "https:" && isWalmart ? url.href : "";
+      } catch (_) { return ""; }
+    }
+    function escapeHTML(value) {
+      return String(value ?? "").replace(/[&<>"']/g, char => ({
+        "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"
+      })[char]);
+    }
+    function renderProducts() {
+      const query = searchInput.value.toLowerCase().trim();
+      let filtered = products.filter(product => {
+        const categoryMatch = selectedCategory === "All" || product.category === selectedCategory;
+        const searchMatch = `${product.name} ${product.description} ${product.category}`.toLowerCase().includes(query);
+        return categoryMatch && searchMatch;
+      });
+      const sort = sortSelect.value;
+      if (sort === "name") filtered.sort((a,b) => a.name.localeCompare(b.name));
+      if (sort === "low") filtered.sort((a,b) => Number(a.priceValue) - Number(b.priceValue));
+      if (sort === "high") filtered.sort((a,b) => Number(b.priceValue) - Number(a.priceValue));
+
+      if (!filtered.length) {
+        const hasProducts = products.length > 0;
+        productList.innerHTML = `<div class="empty"><h3>${hasProducts ? "No products found" : "Products Coming Soon!"}</h3><p>${hasProducts ? "Try another search term or category." : "We are preparing our featured product picks. Product listings will appear here once added."}</p></div>`;
+        return;
+      }
+      productList.innerHTML = filtered.map(product => {
+        const imageUrl = safeImageUrl(product.image);
+        const affiliateUrl = safeAffiliateUrl(product.affiliateUrl);
+        const image = imageUrl
+          ? `<img class="product-image" src="${escapeHTML(imageUrl)}" alt="${escapeHTML(product.name)}" loading="lazy">`
+          : `<span class="image-placeholder" aria-hidden="true">🛍️</span>`;
+        const buy = affiliateUrl
+          ? `<a class="buy-btn" href="${escapeHTML(affiliateUrl)}" target="_blank" rel="sponsored nofollow noopener">Buy Now at Walmart</a>`
+          : `<span class="buy-btn" aria-label="Product link not available">Link coming soon</span>`;
+        return `<article class="product-card"><div class="product-image-wrap">${image}</div><div class="product-info"><span class="product-category">${escapeHTML(product.category)}</span><h3>${escapeHTML(product.name)}</h3><p>${escapeHTML(product.description)}</p><div class="price">${escapeHTML(product.price || "See retailer for price")}</div><div class="price-note">Price and availability may change</div>${buy}</div></article>`;
+      }).join("");
+    }
+    document.querySelectorAll(".filter").forEach(button => {
+      button.addEventListener("click", () => setCategory(button.dataset.category));
+    });
+    document.getElementById("searchForm").addEventListener("submit", event => {
+      event.preventDefault();
+      setCategory("All");
+      renderProducts();
+      document.getElementById("deals").scrollIntoView({behavior:"smooth"});
+    });
+    searchInput.addEventListener("input", renderProducts);
+    sortSelect.addEventListener("change", renderProducts);
+    document.getElementById("year").textContent = new Date().getFullYear();
+    renderProducts();
+  </script>
 </body>
 </html>
